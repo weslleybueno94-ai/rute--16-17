@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isso Tudo Passa — Uma Carta Com Fé</title>
+
+  <!-- Meta tags para prévia no WhatsApp e redes sociais (Open Graph) -->
+  <meta name="description" content="Uma carta aberta com fé, respeito e esperança: a tempestade passa e desistir não é o único caminho." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://fascinating-sawine-08aa91.netlify.app/" />
+  <meta property="og:title" content="Isso Tudo Passa — Uma Carta Com Fé" />
+  <meta property="og:description" content="Uma carta aberta com fé, respeito e esperança: a tempestade passa e desistir não é o único caminho." />
+  <meta property="og:image" content="https://fascinating-sawine-08aa91.netlify.app/foto1.jpg.jpeg" />
+  <meta property="og:image:alt" content="Momento especial de abertura da carta" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Isso Tudo Passa — Uma Carta Com Fé" />
+  <meta name="twitter:description" content="Uma carta aberta com fé, respeito e esperança: a tempestade passa e desistir não é o único caminho." />
+  <meta name="twitter:image" content="https://fascinating-sawine-08aa91.netlify.app/foto1.jpg.jpeg" />
+  
+  <!-- Fontes elegantes do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            morning: {
+              bg: '#F9F6F1',      /* Off-white quente */
+              card: '#EDE6DC',    /* Bege suave */
+              text: '#3A3532',    /* Marrom-grafite */
+              muted: '#6E6660',   /* Cinza quente para legendas */
+              gold: '#B08D57',    /* Dourado envelhecido */
+              sage: '#6B7B6E',    /* Verde-sálvia */
+              sageDark: '#566459' /* Verde-sálvia hover */
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #F9F6F1;
+      color: #3A3532;
+      font-family: 'Inter', sans-serif;
+    }
+    /* Animação suave de surgimento ao rolar a página */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-morning-gold/20 selection:text-morning-text">
+
+  <!-- 1. HERO (ABERTURA) -->
+  <header class="relative min-h-screen flex flex-col items-center justify-center px-6 py-16 text-center overflow-hidden">
+    <!-- Detalhe decorativo suave -->
+    <div class="w-12 h-[1px] bg-morning-gold mb-8 reveal"></div>
+    
+    <p class="text-xs uppercase tracking-[0.25em] text-morning-gold font-medium mb-4 reveal">
+      Para você, com calma e fé
+    </p>
+    
+    <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl leading-tight max-w-2xl text-morning-text mb-6 reveal">
+      A tempestade não é o fim da história. <span class="italic text-morning-gold">Isso tudo passa.</span>
+    </h1>
+    
+    <p class="text-base sm:text-lg text-morning-muted font-light max-w-md mb-10 leading-relaxed reveal">
+      Não escrevi isto para cobrar respostas, nem para apressar o tempo. Escrevi apenas porque acredito em Deus, na nossa caminhada e que desistir não é o único caminho.
+    </p>
+
+    <!-- FOTO 1 (Capa / Destaque) -->
+    <figure class="w-full max-w-md mb-10 reveal">
+      <div class="w-full h-72 sm:h-80 rounded-2xl overflow-hidden shadow-lg shadow-morning-text/5 border border-morning-card bg-morning-card flex items-center justify-center">
+        <img 
+          src="https://fascinating-sawine-08aa91.netlify.app/foto1.jpg.jpeg" 
+          alt="Momento especial de abertura" 
+          class="w-full h-full object-cover"
+        />
+      </div>
+      <figcaption class="mt-3 text-sm text-morning-muted italic font-serif text-lg">
+        “Mesmo quando o céu muda, o que foi vivido com verdade permanece.”
+      </figcaption>
+    </figure>
+
+    <a href="#momento" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-morning-text hover:text-morning-gold transition-colors reveal">
+      <span>Leia com calma</span>
+      <svg class="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+      </svg>
+    </a>
+  </header>
+
+  <!-- 2. O MOMENTO PRESENTE -->
+  <section id="momento" class="py-20 px-6 max-w-2xl mx-auto">
+    <div class="space-y-6 text-base sm:text-lg font-light leading-relaxed text-morning-text/90 reveal">
+      <h2 class="font-serif text-3xl sm:text-4xl text-morning-text mb-6">
+        Eu sei que dói agora.
+      </h2>
+      <p>
+        Eu respeito o seu espaço e reconheço o peso do momento que estamos vivendo. Não quero minimizar nada do que aconteceu, nem fingir que está tudo simples.
+      </p>
+      <p>
+        Mas quando a poeira sobe, é muito fácil olhar só para o cansaço e achar que não tem mais jeito. Só que eu escolho olhar um pouco mais longe — com fé, maturidade e a certeza de que fases difíceis também passam.
+      </p>
+    </div>
+  </section>
+
+  <!-- 3. O PAPEL DE DEUS & A FÉ -->
+  <section class="py-20 px-6 bg-morning-card/60">
+    <div class="max-w-2xl mx-auto text-center reveal">
+      <div class="w-10 h-[1px] bg-morning-gold mx-auto mb-8"></div>
+      
+      <blockquote class="font-serif text-2xl sm:text-3xl md:text-4xl italic text-morning-text leading-snug mb-6">
+        “O choro pode durar uma noite, mas a alegria vem pela manhã.”
+      </blockquote>
+      <p class="text-xs uppercase tracking-[0.2em] text-morning-gold font-medium mb-10">
+        Salmos 30:5
+      </p>
+
+      <div class="space-y-5 text-base font-light leading-relaxed text-morning-text/90 text-left sm:text-center">
+        <p>
+          Acredito de verdade que Deus não nos trouxe até aqui por acaso. Quando colocamos nossas dores, orgulhos e medos nas mãos d'Ele, aprendemos que existe um tempo certo para tudo — inclusive para respirar, curar e recomeçar com mais sabedoria.
+        </p>
+        <p>
+          Não te peço perfeição. Só acredito que, quando existe amor, verdade e Deus no centro, vale a pena ter fé e não desistir na primeira tempestade.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. MEMÓRIAS & PROPÓSITO (GALERIA PARA SUAS FOTOS) -->
+  <section class="py-24 px-6 max-w-4xl mx-auto">
+    <div class="text-center mb-14 reveal">
+      <p class="text-xs uppercase tracking-[0.2em] text-morning-gold mb-3">Nossa caminhada</p>
+      <h2 class="font-serif text-3xl sm:text-4xl text-morning-text">
+        O que construímos vale a pena lembrar
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- FOTO 2 -->
+      <figure class="reveal">
+        <div class="rounded-2xl overflow-hidden bg-morning-card h-80 shadow-md shadow-morning-text/5">
+          <img 
+            src="https://fascinating-sawine-08aa91.netlify.app/foto2.jpg.jpeg" 
+            alt="Nossa memória 1" 
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <figcaption class="mt-3 text-sm text-morning-muted italic text-center font-serif text-lg">
+          “Um registro da paz que já tivemos — e que ainda pode voltar.”
+        </figcaption>
+      </figure>
+
+      <!-- FOTO 3 -->
+      <figure class="reveal md:mt-10">
+        <div class="rounded-2xl overflow-hidden bg-morning-card h-80 shadow-md shadow-morning-text/5">
+          <img 
+            src="https://fascinating-sawine-08aa91.netlify.app/foto3.jpg.jpeg" 
+            alt="Nossa memória 2" 
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <figcaption class="mt-3 text-sm text-morning-muted italic text-center font-serif text-lg">
+          “No tempo de Deus, a esperança sempre encontra um caminho.”
+        </figcaption>
+      </figure>
+
+      <!-- FOTO 4 -->
+      <figure class="reveal">
+        <div class="rounded-2xl overflow-hidden bg-morning-card h-80 shadow-md shadow-morning-text/5">
+          <img 
+            src="https://fascinating-sawine-08aa91.netlify.app/foto4.jpg.jpeg" 
+            alt="Nossa memória 3" 
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <figcaption class="mt-3 text-sm text-morning-muted italic text-center font-serif text-lg">
+          “Cada cuidado que tivemos um com o outro continua tendo valor.”
+        </figcaption>
+      </figure>
+
+      <!-- FOTO 5 -->
+      <figure class="reveal md:mt-10">
+        <div class="rounded-2xl overflow-hidden bg-morning-card h-80 shadow-md shadow-morning-text/5">
+          <img 
+            src="https://fascinating-sawine-08aa91.netlify.app/foto5.jpg.jpeg" 
+            alt="Nossa memória 4" 
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <figcaption class="mt-3 text-sm text-morning-muted italic text-center font-serif text-lg">
+          “Com fé, o que parecia pausa vira recomeço.”
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5. PROMESSA & ESPERANÇA -->
+  <section class="py-16 px-6 max-w-2xl mx-auto text-center reveal">
+    <div class="bg-morning-card/50 border border-morning-gold/20 rounded-2xl p-8 sm:p-12">
+      <p class="font-serif text-2xl sm:text-3xl text-morning-text leading-relaxed mb-4">
+        Eu não desisto da gente.
+      </p>
+      <p class="text-base font-light text-morning-text/85 leading-relaxed mb-6">
+        Continuo orando por nós, pelo nosso coração e pela nossa paz. Acredito que tudo isso vai passar e que, no tempo de Deus, vamos olhar para trás sabendo que a fé foi maior do que o medo.
+      </p>
+      <p class="font-serif italic text-morning-gold text-xl">
+        “O amor tudo sofre, tudo crê, tudo espera, tudo suporta.” — 1 Coríntios 13:7
+      </p>
+    </div>
+  </section>
+
+  <!-- 6. FECHAMENTO (CTA SUAVE) -->
+  <footer class="py-20 px-6 text-center reveal">
+    <div class="max-w-md mx-auto mb-8">
+      <p class="font-serif italic text-morning-gold text-xl leading-relaxed mb-3">
+        “E não nos cansemos de fazer o bem, pois no tempo próprio colheremos, se não desanimarmos.”
+      </p>
+      <p class="text-xs uppercase tracking-[0.2em] text-morning-muted font-medium mb-6">
+        Gálatas 6:9
+      </p>
+      <p class="text-sm text-morning-muted font-light leading-relaxed">
+        Sem pressa e sem pressão. Quando você estiver pronta e seu coração sentir paz, é só clicar no botão abaixo e me mandar uma mensagem.
+      </p>
+    </div>
+    
+    <!-- WhatsApp atualizado: 41 98839-3783 -->
+    <a 
+      href="https://wa.me/5541988393783?text=Oi%2C%20eu%20li%20a%20carta%20que%20voc%C3%AA%20fez.%20Quando%20eu%20estiver%20pronta%2C%20vamos%20conversar%20com%20calma." 
+      target="_blank" 
+      rel="noopener noreferrer"
+      class="inline-block bg-morning-sage hover:bg-morning-sageDark text-morning-bg text-sm font-medium tracking-wide px-8 py-4 rounded-full shadow-md transition-all duration-300 hover:-translate-y-0.5"
+    >
+      Conversar quando estiver pronta
+    </a>
+
+    <div class="w-8 h-[1px] bg-morning-gold/50 mx-auto mt-14 mb-4"></div>
+    <p class="text-xs text-morning-muted/70 tracking-wider uppercase">
+      Com fé e respeito
+    </p>
+  </footer>
+
+  <!-- Script simples para animação suave ao rolar -->
+  <script>
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    reveals.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
